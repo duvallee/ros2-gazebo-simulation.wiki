@@ -7,7 +7,8 @@ ROS2 URDF 시뮬레이션을 하기 위해서는 먼저 우분투(20.04.x) 버�
 * [ROS 작업공간(workspace) 만들기 예제 다운로드](https://github.com/duvallee/ros2-gazebo-simulation/archive/refs/tags/ros2_urdf_simulation_workspace.zip)
 
 실행은 다음과 같이 터미널 창에서 실행을 합니다.
-\$ ros2 launch manipulator manipulator.launch.py
+
+$ ros2 launch manipulator manipulator.launch.py
 
 ![screenshot](https://user-images.githubusercontent.com/6201935/210193167-78549a7f-6959-41dd-ab90-45a71fc8bd9c.png)
 
